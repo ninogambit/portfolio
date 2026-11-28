@@ -1,3 +1,4 @@
+
 **Digital Clock - ATtiny85, Shift Registers und DS1307 RTC**
 
 Designed and programmed a custom digital clock PCB based on the ATtiny85 microcontroller with minimized GPIO usage using two 74HC595 shift registers to control a four-digit 7-segment display.
@@ -19,5 +20,4 @@ Designed and programmed a custom digital clock PCB based on the ATtiny85 microco
 
 <img width="4032" height="3024" alt="IMG_5921" src="https://github.com/user-attachments/assets/63757bff-9058-48dc-9b17-d888a9dd664e" />
 
-<img width="1484" height="932" alt="Screenshot 2026-11-12 at 18 23 56" src="https://github.com/user-attachments/assets/9289763b-fb4a-46e6-85a2-70585cb288c9" />
-
+<img width="3024" height="4032" alt="IMG_4707" src="https://github.com/user-attachments/assets/8f2cd6ce-2cb5-45ae-bbf7-08ba3909bc30" />
